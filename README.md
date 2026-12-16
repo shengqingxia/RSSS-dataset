@@ -26,7 +26,7 @@ Existing semantic segmentation methods often suffer from performance degradation
 
 By exploiting the structural properties and spatial layouts of residential houses, which remain largely invariant across environmental changes, RSSS improves semantic segmentation robustness without requiring model retraining for new environments.
 
-![RSSS method overview](assets/rsss_overview.png)
+![RSSS method overview](rsss_overview.png)
 
 ## Dataset Access
 
