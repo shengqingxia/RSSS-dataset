@@ -16,7 +16,7 @@ The dataset covers six representative environmental settings:
 - **Winter + Rain:** Winter scenes captured under rainy conditions.
 - **Twilight:** Low-light conditions during twilight hours.
 
-![Sample images across six environmental settings](assets/rsss_samples.png)
+![Sample images across six environmental settings](sample2.png)
 
 *Representative aerial images of residential houses across diverse environmental settings.*
 
